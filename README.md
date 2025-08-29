@@ -1,6 +1,6 @@
-# ulujs
+# agyus
 
-`ulujs` is a JavaScript library for interacting with smart contracts on the AVM blockchains. It provides a convenient interface for interacting with the smart contract tokens, nfts, and dexes.
+`agyus` is a JavaScript library for interacting with smart contracts on the AVM blockchains. It provides a convenient interface for interacting with the smart contract tokens, nfts, and dexes.
 
 ## Features
 
@@ -9,10 +9,10 @@
 
 ## Installation
 
-Install `ulujs` in your project with:
+Install `agyus` in your project with:
 
 ```bash
-npm install ulujs
+npm install agyus
 ```
 
 ## Implementations
@@ -25,7 +25,7 @@ npm install ulujs
 
 ## Usage
 
-Import and initialize the `ulujs` library in your project:
+Import and initialize the `agyus` library in your project:
 
 ```javascript
 import algosdk from "algosdk";
@@ -104,14 +104,12 @@ The following methods are available for standard ARC200 token functionalities:
 
 ## API Reference
 
-Each method provided by `ulujs` offers specific functionalities:
+Each method provided by `agyus` offers specific functionalities:
 
 - `getEvents()`: Retrieves all events of the smart contract.
 
 ## Contributing
 
-Contributions to `ulujs` are welcome. Please adhere to the existing code style and ensure all tests pass.
+Contributions to `agyus` are welcome. Please adhere to the existing code style and ensure all tests pass.
 
-## License
 
-`ulujs` is [MIT licensed](./LICENSE).
